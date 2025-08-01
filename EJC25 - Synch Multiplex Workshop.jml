@@ -1,0 +1,184 @@
+<?xml version="1.0"?>
+<!DOCTYPE jml SYSTEM "file://jml.dtd">
+<jml version="1.2">
+<patternlist>
+<title>Synchronous Multiplex Tricks</title>
+<line display="Synchronous Multiplex Tricks"/>
+
+<line display="4 Balls - low"/>
+
+<line display="(2,4x) ([4x4],2)*" notation="siteswap">
+pattern=(2,4x) ([4x4],2)*
+</line>
+<line display="(2,4) ([4x4],2x)*" notation="siteswap">
+pattern=(2,4) ([4x4],2x)*
+</line>
+<line display="([4x4x],2) (4x,2x)*" notation="siteswap">
+pattern=([4x4x],2) (4x,2x)*
+</line>
+<line display="(2,4x) ([2x2x],4) (2,[4x4])*" notation="siteswap">
+pattern=(2,4x) ([2x2x],4) (2,[4x4])*
+</line>
+
+<line display="4 balls - high"/>
+
+<line display="(2,4x) ([4x4],6) (4,0)*" notation="siteswap">
+pattern=(2,4x) ([4x4],6) (4,0)*
+</line>
+<line display="(2,4x) ([4x4],6x) (4x,0)*" notation="siteswap">
+pattern=(2,4x) ([4x4],6x) (4x,0)*
+</line>
+<line display="(2,4) ([64x],2x) (4x,2x)*" notation="siteswap">
+pattern=(2,4) ([64x],2x) (4x,2x)*
+</line>
+<line display="(2,4x) ([6x6],4x) (2x,0)*" notation="siteswap">
+pattern=(2,4x) ([6x6],4x) (2x,0)*
+</line>
+<line display="([6x6],2) (2x,6) (0,2)*" notation="siteswap">
+pattern=([6x6],2) (2x,6) (0,2)*
+</line>
+<line display="([6x6],2x) (2x,6x) (0,2)*" notation="siteswap">
+pattern=([6x6],2x) (2x,6x) (0,2)*
+</line>
+
+<line display="5 balls - low"/>	
+
+<line display="([4x4],2)*" notation="siteswap">
+pattern=([4x4],2)*
+</line>
+<line display="([44],[44]) (4x,0)*" notation="siteswap">
+pattern=([44],[44]) (4x,0)*
+</line>
+<line display="([44],2x)*" notation="siteswap">
+pattern=([44],2x)*
+</line>
+
+<line display="5 balls - high"/>	
+
+<line display="([4x4],6x) (4x,2)*" notation="siteswap">
+pattern=([4x4],6x) (4x,2)*
+</line>
+<line display="([6x6],2) (2,6) (6,2)*" notation="siteswap">
+pattern=([6x6],2) (2,6) (6,2)*
+</line>
+<line display="([6x6],4) (2,2)*" notation="siteswap">
+pattern=([6x6],4) (2,2)*
+</line>
+<line display="([6x6],4x) (2,2)" notation="siteswap">
+pattern=([6x6],4x) (2,2)
+</line>
+<line display="([6x6],4x) (6x,2) (4,2)*" notation="siteswap">
+pattern=([6x6],4x) (6x,2) (4,2)*
+</line>
+<line display="([6x6],2) (2x,[6x6]) (0,2)*" notation="siteswap">
+pattern=([6x6],2) (2x,[6x6]) (0,2)*
+</line>
+<line display="([6x6],2) (0,[6x6]) (6x,0) (2,6x)" notation="siteswap">
+pattern=([6x6],2) (0,[6x6]) (6x,0) (2,6x)
+</line>
+<line display="([6x6],2) (6x,[2x2x]) ([6x6],0) (6x,2x) (4,2)*" notation="siteswap">
+pattern=([6x6],2) (6x,[2x2x]) ([6x6],0) (6x,2x) (4,2)*
+</line>
+<line display="([6x6x],[4x4x]) (2x,0) ([22],4)*" notation="siteswap">
+pattern=([6x6x],[4x4x]) (2x,0) ([22],4)*
+</line>
+
+<line display="5 balls - triplex"/>	
+
+<line display="([4x4x4],2) (4x,2)*" notation="siteswap">
+pattern=([4x4x4],2) (4x,2)*
+</line>
+<line display="([4x4x4],6x) (4x,0) (4x,[22])*" notation="siteswap">
+pattern=([4x4x4],6x) (4x,0) (4x,[22])*
+</line>
+<line display="([6x6x6],4x) (2x,0) (4x,2)*" notation="siteswap">
+pattern=([6x6x6],4x) (2x,0) (4x,2)*
+</line>
+
+<line display="6 balls - low"/>	
+
+<line display="([44],4)*" notation="siteswap">
+pattern=([44],4)*
+</line>
+<line display="([4x4x4],2) (2,[4x4]) ([4x4],[22])*" notation="siteswap">
+pattern=([4x4x4],2) (2,[4x4]) ([4x4],[22])*
+</line>
+<line display="([4x44],2) (4,[22]) ([4x4],[222])*" notation="siteswap">
+pattern=([4x44],2) (4,[22]) ([4x4],[222])*
+</line>
+<line display="([4x44],2) (0,[4x44]) ([44],2)*" notation="siteswap">
+pattern=([4x44],2) (0,[4x44]) ([44],2)*
+</line>
+
+<line display="6 balls - high"/>	
+
+<line display="([6x6],[4x4]) (2,2)*" notation="siteswap">
+pattern=([6x6],[4x4]) (2,2)*
+</line>
+<line display="([4x4x4],6x) (2,2) ([4x4],[222])*" notation="siteswap">
+pattern=([4x4x4],6x) (2,2) ([4x4],[222])*
+</line>
+<line display="([6x6],2) (2,[6x6]) (6,2)*" notation="siteswap">
+pattern=([6x6],2) (2,[6x6]) (6,2)*
+</line>
+<line display="([4x4x4],[22]) (2,[4x4]) ([4x4],[6x6]) (6x,2) (2,[22])*" notation="siteswap">
+pattern=([4x4x4],[22]) (2,[4x4]) ([4x4],[6x6]) (6x,2) (2,[22])*
+</line>
+<line display="([6x6x6],[4x4x]) (2x,0) ([22],4x)" notation="siteswap">
+pattern=([6x6x6],[4x4x]) (2x,0) ([22],4x)
+</line>
+<line display="([4x4x44],2) (4,2) ([4x4],[222]) (4x,[222])*" notation="siteswap">
+pattern=([4x4x44],2) (4,2) ([4x4],[222]) (4x,[222])*
+</line>
+
+<line display="7 balls - low"/>	
+
+<line display="([4x4x4],[22]) (2,[4x4x4]) ([4x4],[22])*" notation="siteswap">
+pattern=([4x4x4],[22]) (2,[4x4x4]) ([4x4],[22])*
+</line>
+<line display="([4x44],2)*" notation="siteswap">
+pattern=([4x44],2)*
+</line>
+
+<line display="7 balls - high"/>	
+
+<line display="([6x6],2)*" notation="siteswap">
+pattern=([6x6],2)*
+</line>
+<line display="([4x4x4],[6x6]) (2,2)*" notation="siteswap">
+pattern=([4x4x4],[6x6]) (2,2)*
+</line>
+<line display="([4x4x4],[22]) (2,[4x4x4]) ([4x4],[6x6]) ([6x6],2) (2,[22])*" notation="siteswap">
+pattern=([4x4x4],[22]) (2,[4x4x4]) ([4x4],[6x6]) ([6x6],2) (2,[22])*
+</line>
+<line display="([4x4x44],[22]) (2,[4x4]) ([4x44],[22]) (4x,[222])*" notation="siteswap">
+pattern=([4x4x44],[22]) (2,[4x4]) ([4x44],[22]) (4x,[222])*
+</line>
+
+<line display="8 balls - low"/>	
+
+<line display="([4x4x4],[22])*" notation="siteswap">
+pattern=([4x4x4],[22])*
+</line>
+
+<line display="([4x4x44],[22]) (2,[4x4x4]) ([4x44],[22]) ([4x4],[222])*" notation="siteswap">
+pattern=([4x4x44],[22]) (2,[4x4x4]) ([4x44],[22]) ([4x4],[222])*
+</line>
+
+<line display="8 balls - high"/>	
+
+<line display="([4x4x44],[6x6]) (2,2) ([4x4x4],[222]) (2,[4x4x44]) ([4x4],[22])*" notation="siteswap">
+pattern=([4x4x44],[6x6]) (2,2) ([4x4x4],[222]) (2,[4x4x44]) ([4x4],[22])*
+</line>
+<line display="([22],[4x44]) ([6x6x6],[4x4]) (2,[22])" notation="siteswap">
+pattern=([22],[4x44]) ([6x6x6],[4x4]) (2,[22])
+</line>
+
+<line display="10 balls"/>	
+
+<line display="([4x4x44],[22])*" notation="siteswap">
+pattern=([4x4x44],[22])*
+</line>
+
+</patternlist>
+</jml>
